@@ -1,0 +1,19 @@
+# Build Folders
+bin/
+obj/
+
+# Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Resx e Designer
+*.Designer.cs
+*.resx
+
+# Configurações de ambiente
+.env
+
+# Outros arquivos temporários
+*.log
